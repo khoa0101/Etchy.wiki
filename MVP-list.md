@@ -18,5 +18,5 @@ Ecstasy, an Etsy clone, is an e-commerce website that allows sellers to list the
 * Users can view reviews/comments on products
 * Users can edit reviews/comments
 ### 6. Search (04/13/2021, 1 day)
-* USers search for products and sellers.
+* Users search for products and sellers.
 ### 7. Production README (04/14/2021, 1 day)
