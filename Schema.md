@@ -19,6 +19,8 @@
 | `name`          | string        | not null, indexed     |
 | `type`          | string        | not null, indexed     |
 | `quantity`      | integer       | not null              |
+| `price`         | float         | not null              |
+| `discount`      | float         | not null              |
 | `seller_id`     | integer       | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
