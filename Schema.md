@@ -19,7 +19,7 @@
 | `name`          | string        | not null, indexed     |
 | `type`          | string        | not null, indexed     |
 | `quantity`      | integer       | not null              |
-| `user_id`       | integer       | not null, indexed     |
+| `seller_id`     | integer       | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on `name`
@@ -37,5 +37,17 @@
 * index on `product_id`
 * index on `buyer_id`
 ## `comments`
-
-## `search`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | string        | not null, indexed     |
+| `body`          | string        | not null              |
+| `rating`        | integer       | not null, indexed     |
+| `product_id`    | integer       | not null, indexed     |
+| `author_id`     | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* index on `title`
+* index on `rating`
+* index on `product_id`
+* index on `author_id`
