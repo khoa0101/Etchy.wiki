@@ -18,13 +18,24 @@
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null, indexed     |
 | `type`          | string        | not null, indexed     |
-| `user_id`       | string        | not null, indexed     |
+| `quantity`      | integer       | not null              |
+| `user_id`       | integer       | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on `name`
 * index on `type`
 * index on `user_id` 
 ## `cart`
-## `order`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `product_id`    | integer       | not null, indexed     |
+| `buyer_id`      | integer       | not null, indexed     |
+| `quantity`      | integer       | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* index on `product_id`
+* index on `buyer_id`
 ## `comments`
+
 ## `search`
