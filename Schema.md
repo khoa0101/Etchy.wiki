@@ -24,7 +24,7 @@
 | `updated_at`    | datetime      | not null              |
 * index on `name`
 * index on `type`
-* index on `user_id` 
+* index on `seller_id` 
 ## `cart`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
