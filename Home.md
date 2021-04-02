@@ -4,4 +4,5 @@ Welcome to the Ecstasy wiki!
 - [MVP list](https://github.com/khoa0101/Ecstasy/wiki/MVP-list)
 - [Schema](https://github.com/khoa0101/Ecstasy/wiki/Schema)
 - [Sample State](https://github.com/khoa0101/Ecstasy/wiki/Sample-State)
-- [Backend Route](https://github.com/khoa0101/Ectched/wiki/Backend-Routes)
+- [Backend Route](https://github.com/khoa0101/Ecstasy/wiki/Backend-Routes)
+- [Frontend Route](https://github.com/khoa0101/Ecstasy/wiki/Frontend-Routes)
