@@ -18,6 +18,7 @@
 | `id`            | integer       | not null, primary key          |
 | `name`          | string        | not null, indexed              |
 | `type`          | string        | not null, indexed              |
+| `description`   | text          | not null
 | `quantity`      | integer       | not null                       |
 | `price`         | float         | not null                       |
 | `discount`      | float         | not null                       |
