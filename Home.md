@@ -1,6 +1,6 @@
 Welcome to the Ecstasy wiki!
 # Etchy Design Documents
-[Etsy Live](www.etsy.com)
+[Etsy Live](https://etchy-etsy.herokuapp.com/#/)
 - [MVP list](https://github.com/khoa0101/Etchy/wiki/MVP-list)
 - [Schema](https://github.com/khoa0101/Etchy/wiki/Schema)
 - [Sample State](https://github.com/khoa0101/Etchy/wiki/Sample-State)
