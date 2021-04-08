@@ -4,21 +4,12 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `ProfileComponent`
-  * `SellerProducts`
-    * `/cart/:cartId`
-      * `CartShow`
-    * `/cart/:cartId/edit`
-      * `CartForm`
+* `/cart/:cartId`
+  * `CartShow`
 * `/products`
   * `ProductIndex`
      * `ProductIndexItem`
-* `/products/new`
-  * `ProductForm`
 * `/products/:productId`
   * `ProductShow`
-* `/products/:productId/edit`
-  * `ProductForm`
 * `/search/:term`
   * `ProductIndex`
