@@ -6,11 +6,6 @@
         id: 1,
         username: "demo_1",
         email: "demo_1@demo.com"       
-      },
-      2: {
-        id: 2,
-        username: "demo_2",
-        email: "demo_2@demo.com"
       }
     },
     products: {
