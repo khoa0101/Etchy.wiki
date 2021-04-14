@@ -16,27 +16,17 @@
         quantity: 10,
         price: 50.00,
         discount: 0.00,
-        seller_id: 1
-
-      },
-      2: {
-        id: 2,
-        name: "Artsy T-Shirt",
-        type: "T-Shirt",
-        quantity: 20,
-        price: 20.00,
-        discount: 0.00,
-        seller_id: 2
+        seller: {id: 1,...}
+        carts: {
+          1: {
+            quantity: 2,
+            product_id: 2,
+            buyer_id: 1
+          }
+        }
       }
     },
-    cart: {
-      1: {
-        quantity: 2,
-        product_id: 2,
-        buyer_id: 1
-      }
-    },
-    comment: {
+    comments: {
       1: {
         title: "Great T-Shirt",
         body: "The design is great and the materials are so comfortable! Fits perfectly."
