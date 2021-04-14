@@ -5,7 +5,14 @@
       1: {
         id: 1,
         username: "demo_1",
-        email: "demo_1@demo.com"       
+        email: "demo_1@demo.com",
+        carts: {
+          1: {
+            quantity: 2,
+            product_id: 2,
+            buyer_id: 1
+          }
+        }       
       }
     },
     products: {
@@ -17,13 +24,6 @@
         price: 50.00,
         discount: 0.00,
         seller: {id: 1,...}
-        carts: {
-          1: {
-            quantity: 2,
-            product_id: 2,
-            buyer_id: 1
-          }
-        }
       }
     },
     comments: {
