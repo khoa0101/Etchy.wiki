@@ -1,6 +1,13 @@
 ```javascript
 {
   entities: {
+    carts: {
+      1: {
+        id: 1,
+        buyer: {...},
+        product: {...}
+      }
+    },
     users: {
       1: {
         id: 1,
