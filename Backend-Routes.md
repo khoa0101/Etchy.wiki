@@ -11,7 +11,7 @@
 * `GET /api/products` - return relevant products (filtered by `data`/`params`)
 * `GET /api/products/:id` - return product
 * `POST /api/products` - create product
-### `cart`
+### `carts`
 * `GET /api/carts/:id` - return cart
 * `POST /api/carts` - create cart
 * `PATCH /api/carts/:id` - edit cart
