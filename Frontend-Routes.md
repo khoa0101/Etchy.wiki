@@ -4,8 +4,8 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/cart/:cartId`
-  * `CartShow`
+* `/cart/`
+  * `Cart`
 * `/products`
   * `ProductIndex`
      * `ProductIndexItem`
